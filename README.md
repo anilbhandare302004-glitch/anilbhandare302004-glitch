@@ -1,22 +1,20 @@
-## Hi there 👋
 
-<!--
 # Hi, I'm Anil Bhandare 👋
 
 ### Aspiring Data Analyst | SQL | Excel | Python | Power BI
 
 Welcome to my GitHub profile!
 
-## About Me
+## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Engineering (2026)
 - 📊 Interested in Data Analytics and Data Engineering
 - 💻 Learning SQL, Python, Excel and Power BI
-- 📈 Interested in data visualization and business insights
+- 📈 Interested in Data Visualization and Business Insights
 - 🎯 Building practical projects to improve my analytical skills
 - 🚀 Looking for entry-level Data Analyst and MIS opportunities
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 - **Programming:** Python (Basic)
 - **Database:** SQL, MySQL (Basic)
@@ -24,8 +22,21 @@ Welcome to my GitHub profile!
 - **Visualization:** Power BI, Tableau (Learning)
 - **Tools:** Git, GitHub
 
+## 📂 Featured Projects
 
-## Current Learning Goals
+### 📊 Pizza Sales Analysis
+SQL and Power BI based sales analysis.
+
+### ✈️ Airport Flight Data Analysis
+MySQL-based flight data analysis.
+
+### 🎓 Student Performance Predictor
+Python-based Machine Learning project.
+
+### 🤖 SecureSynth
+Python and AI/ML based synthetic data generation project.
+
+## 📚 Current Learning Goals
 
 - Improve SQL query writing
 - Practice Excel formulas and Pivot Tables
@@ -33,16 +44,11 @@ Welcome to my GitHub profile!
 - Learn Tableau visualization
 - Improve Python for Data Analysis
 
-## Let's Connect
+## 🤝 Let's Connect
 
-- GitHub: https://github.com/anilbhandare302004-glitch
-- LinkedIn: https://www.linkedin.com/in/anilbhandare302004
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/anilbhandare302004)
+- GitHub: [My GitHub](https://github.com/anilbhandare302004-glitch)
 
 ---
 
 ⭐ Thanks for visiting my profile!
-
-**anilbhandare302004-glitch/anilbhandare302004-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
