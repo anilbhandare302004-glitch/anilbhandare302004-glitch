@@ -88,25 +88,6 @@ best-selling products, sales patterns and business KPIs.
 
 **Tools:** Excel, MySQL, Power BI, DAX
 
-### ✈️ Airport Flight Data Analysis
-
-SQL-based analysis of flight data using MySQL
-to extract meaningful insights.
-
-**Tools:** MySQL, SQL
-
-### 🎓 Student Performance Predictor
-
-Machine learning project focused on student performance prediction.
-
-**Tools:** Python, Machine Learning
-
-### 🤖 SecureSynth
-
-AI/ML-based synthetic data generation project.
-
-**Tools:** Python, AI/ML
-
 ---
 
 ## 📚 Currently Learning
